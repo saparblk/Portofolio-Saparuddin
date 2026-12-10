@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saparuddin | IT Infrastructure Engineer</title>
+<meta name="description" content="Portfolio of Saparuddin, IT Infrastructure Engineer with nearly 4 years of experience in the mining industry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --dark:#232221;
+    --dark-2:#2d2c2a;
+    --light:#e4e1db;
+    --paper:#f3f1ec;
+    --ink:#1c1b1a;
+    --muted:#8d8a84;
+    --accent:#f26b1d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--dark);color:var(--light);line-height:1.65;font-size:16px}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:min(1120px,100% - 32px);margin:0 auto}
+  .display{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.9;font-weight:400}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(35,34,33,.92);backdrop-filter:blur(8px);border-bottom:1px solid #3a3936}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px;gap:16px}
+  nav .brand{font-weight:600;text-decoration:none}
+  nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
+  nav ul a{text-decoration:none;color:var(--muted);transition:color .2s}
+  nav ul a:hover{color:var(--light)}
+  @media (max-width:760px){nav ul{display:none}}
+
+  /* HERO */
+  .hero{position:relative;overflow:hidden;min-height:calc(100vh - 60px);display:flex;align-items:flex-end;justify-content:center;padding-top:40px}
+  .hero h1{position:absolute;top:50%;left:50%;transform:translate(-50%,-62%);font-size:clamp(90px,21vw,300px);color:var(--light);white-space:nowrap;z-index:1}
+  .hero img{position:relative;z-index:2;height:min(78vh,640px);width:auto}
+  .hero .tag{position:absolute;z-index:3;bottom:28px;left:0;right:0}
+  .hero .tag .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+  .hero .tag p{font-size:14px;color:var(--light);background:rgba(35,34,33,.75);padding:6px 10px;border-radius:4px}
+  .hero .tag strong{color:var(--accent)}
+
+  section{padding:96px 0}
+  .light{background:var(--paper);color:var(--ink)}
+  .light .muted{color:#6b6862}
+  .muted{color:var(--muted)}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  h2.display{font-size:clamp(48px,8vw,96px);margin-bottom:36px}
+
+  /* ABOUT */
+  .about{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:center}
+  .about img{border-radius:6px;aspect-ratio:4/5;object-fit:cover;width:100%}
+  .about p{font-size:18px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+  .chips span{border:1px solid currentColor;border-radius:99px;padding:4px 12px;font-size:13px;opacity:.8}
+
+  /* EDUCATION */
+  .edu{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center}
+  .edu .meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:600;font-size:20px;margin-bottom:4px}
+  .edu img{border-radius:6px;filter:grayscale(1);aspect-ratio:4/3;object-fit:cover}
+
+  /* SKILLS */
+  .skills{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .card{background:var(--dark-2);border:1px solid #3a3936;border-radius:8px;padding:28px}
+  .card h3{font-size:20px;margin-bottom:16px}
+  .card .chips span{opacity:1;color:var(--light);border-color:#55534f}
+  .tools{margin-top:24px}
+
+  /* CERTS */
+  .certs{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+  .cert img{aspect-ratio:3/4;object-fit:cover;border-radius:4px;border:1px solid #d8d4cc;background:#fff;cursor:zoom-in;transition:transform .2s}
+  .cert img:hover{transform:translateY(-4px)}
+  .cert h3{font-size:15px;margin-top:12px;line-height:1.35}
+  .cert p{font-size:13px;margin-top:4px}
+  @media (max-width:900px){.certs{grid-template-columns:repeat(2,1fr)}}
+
+  /* EXPERIENCE */
+  .job{display:grid;grid-template-columns:220px 1fr;gap:32px;padding:36px 0;border-top:1px solid #3a3936}
+  .job:last-child{border-bottom:1px solid #3a3936}
+  .job .when{font-size:14px;color:var(--accent);font-weight:600}
+  .job h3{font-size:22px;line-height:1.3}
+  .job .co{color:var(--muted);font-size:15px;margin:4px 0 14px}
+  .job ul{padding-left:18px;color:#cfccc6}
+  .job li{margin-bottom:6px}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+  .gallery img{border-radius:6px;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+  /* PROJECTS */
+  .projects{display:grid;gap:28px}
+  .project{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:#fff;border-radius:10px;padding:28px;border:1px solid #e2ded6}
+  .project .pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .project .pics img{border-radius:6px;aspect-ratio:1/1;object-fit:cover;width:100%;cursor:zoom-in}
+  .project .pics.one{grid-template-columns:1fr}
+  .project .pics.one img{aspect-ratio:16/9}
+  .project .date{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+  .project h3{font-size:24px;line-height:1.25;margin:6px 0 4px}
+  .project .where{font-size:14px;margin-bottom:16px}
+  .pse{display:grid;gap:10px}
+  .pse div{font-size:15px}
+  .pse b{display:inline-block;min-width:78px}
+  .project .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+  .project .stack span{background:var(--ink);color:var(--paper);font-size:12px;padding:3px 10px;border-radius:99px}
+
+  /* CONTACT */
+  .contact h2{font-size:clamp(70px,15vw,200px);margin-bottom:24px}
+  .contact p{max-width:640px;font-size:18px}
+  .links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+  .links a{display:block;text-decoration:none;border:1px solid #4a4845;border-radius:8px;padding:20px;transition:border-color .2s,background .2s}
+  .links a:hover{border-color:var(--accent);background:var(--dark-2)}
+  .links small{display:block;color:var(--muted);font-size:13px;margin-bottom:4px}
+  .links span{font-weight:600;word-break:break-all}
+  footer{padding:28px 0;color:var(--muted);font-size:13px;border-top:1px solid #3a3936}
+
+  /* LIGHTBOX */
+  .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;cursor:zoom-out}
+  .lightbox.open{display:flex}
+  .lightbox img{max-height:92vh;max-width:100%;border-radius:4px}
+
+  @media (max-width:860px){
+    section{padding:72px 0}
+    .about,.edu,.skills,.project,.job,.links{grid-template-columns:1fr}
+    .about{gap:32px}
+    .about img{aspect-ratio:1/1}
+    .job{gap:8px}
+    .gallery{grid-template-columns:1fr}
+    .project{padding:20px;gap:24px}
+    .hero img{height:min(62vh,520px)}
+    .hero h1{transform:translate(-50%,-80%)}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="brand">Saparuddin</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <h1 class="display">Portfolio</h1>
+  <img src="images/profile.png" alt="Saparuddin">
+  <div class="tag">
+    <div class="wrap">
+      <p><strong>Saparuddin</strong> · IT Infrastructure Engineer</p>
+      <p>Kalimantan, Indonesia</p>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section class="light" id="about">
+  <div class="wrap about">
+    <img src="images/about.jpg" alt="Saparuddin at a mining site">
+    <div>
+      <div class="eyebrow">About me</div>
+      <h2 class="display">Hello, I'm<br>Saparuddin</h2>
+      <p>IT Infrastructure professional with nearly 4 years of experience in the mining industry, particularly on the PT Pamapersada Nusantara (PAMA) project. Focused on IT Infrastructure, Network Support, Software Support, CCTV, Troubleshooting, IT Helpdesk &amp; Ticketing, and IT Asset Administration.</p>
+      <p class="muted" style="margin-top:14px;font-size:16px">Experienced in the installation, configuration, maintenance, and deployment of IT equipment, as well as troubleshooting hardware, software, applications, and networks to keep operations running smoothly. Accustomed to operational environments that demand quick response, problem-solving, coordination, and attention to detail.</p>
+      <div class="chips">
+        <span>IT Infrastructure</span><span>Network Support</span><span>CCTV</span><span>IT Helpdesk &amp; Ticketing</span><span>IT Asset Administration</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap edu">
+    <div>
+      <div class="eyebrow">Education</div>
+      <h2 class="display">My<br>Education</h2>
+      <div class="meta"><span>SMK Bhakti Loa Janan</span><span class="muted">2018 – 2021</span></div>
+      <p class="muted" style="margin-bottom:16px">Computer and Network Engineering (TKJ)</p>
+      <p>I built a solid foundation in computer networking, computer hardware, design, and software fundamentals: how networks are structured and configured, how computer systems are assembled and maintained, and how basic software supports everyday work.</p>
+      <p style="margin-top:12px">I completed an internship as an <strong>IT Support at PT Trinity Auto</strong>, my first hands-on experience supporting users and handling technical issues in a real working environment. It shaped my interest in IT infrastructure and prepared me for my career in the mining industry.</p>
+    </div>
+    <img src="images/field-komatsu.jpg" alt="Working on a Komatsu unit">
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow">Skills</div>
+    <h2 class="display">Personal Skills</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>IT Infrastructure &amp; Field Systems</h3>
+        <div class="chips">
+          <span>Network Configuration &amp; Troubleshooting</span><span>PtP &amp; PtMP Links</span><span>Cisco</span><span>MikroTik</span><span>Ubiquiti</span><span>Huawei</span><span>Ruijie</span><span>CCTV (NVR &amp; DVR)</span><span>Komatsu VHMS</span><span>Mobile Tower Installation</span><span>Solar Cell Power</span><span>Radio Communication &amp; HT</span><span>Computer, Laptop &amp; Printer Maintenance</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Software, Documentation &amp; Creative</h3>
+        <div class="chips">
+          <span>Database</span><span>Basic Programming &amp; Scripting</span><span>Microsoft Office</span><span>Technical Documentation</span><span>IT Administration</span><span>Graphic Design</span><span>Photography</span><span>Videography &amp; Editing</span><span>Teamwork</span><span>Communication</span>
+        </div>
+      </div>
+    </div>
+    <div class="card tools">
+      <h3>Tools &amp; Platforms</h3>
+      <div class="chips">
+        <span>Node-RED</span><span>Grafana</span><span>The Dude</span><span>Raspberry Pi</span><span>LattePanda</span><span>Linux</span><span>Python</span><span>MySQL</span><span>PHP</span><span>HTML &amp; CSS</span><span>IT Ticketing</span><span>SAP</span><span>Ellipse</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="light" id="certifications">
+  <div class="wrap">
+    <div class="eyebrow">Credentials</div>
+    <h2 class="display">Training &amp;<br>Certifications</h2>
+    <div class="certs">
+      <div class="cert">
+        <img src="images/cert-blk.jpg" alt="Certificate Pemrograman Perangkat Lunak untuk Bisnis">
+        <h3>Pemrograman Perangkat Lunak untuk Bisnis</h3>
+        <p class="muted">Balai Latihan Kerja Samarinda<br>March – May 2022</p>
+      </div>
+      <div class="cert">
+        <img src="images/cert-k3.jpg" alt="Certificate Teknisi K3 Listrik">
+        <h3>Teknisi K3 Listrik</h3>
+        <p class="muted">Kemnaker &amp; PT Fresh Galang Mandiri (PT Pamapersada Nusantara)<br>Oct 2024 – Oct 2027</p>
+      </div>
+      <div class="cert">
+        <img src="images/cert-bnsp.jpg" alt="BNSP Competency Certificate">
+        <h3>BNSP: Penanggulangan Bencana dan Tanggap Darurat</h3>
+        <p class="muted">BNSP<br>Feb 2025 – Feb 2028</p>
+      </div>
+      <div class="cert">
+        <img src="images/cert-she.jpg" alt="SHE Pertama Plus Certificate">
+        <h3>SHE Pertama Plus</h3>
+        <p class="muted">PT Pamapersada Nusantara<br>June 2024</p>
+      </div>
+      <div class="cert">
+        <img src="images/cert-revou.jpg" alt="RevoU Data Analytics Certificate">
+        <h3>Mini Course Data Analytics</h3>
+        <p class="muted">RevoU<br>October 2025</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow">Career</div>
+    <h2 class="display">Work<br>Experience</h2>
+
+    <div class="job">
+      <div class="when">Jan 2026 – Present</div>
+      <div>
+        <h3>Information Technology Infrastructure Engineer</h3>
+        <p class="co">PT Astra Graphia Information Technology · Project PT Pamapersada Nusantara, Site NPRL, Barito Utara, Central Kalimantan</p>
+        <ul>
+          <li>Develop network monitoring and operational digitalization with Node-RED and Grafana for real-time device and data monitoring.</li>
+          <li>Troubleshoot hardware (computers, printers, operational support devices), software and applications, including installation, configuration, and error handling.</li>
+          <li>Install and troubleshoot networks: connectivity checks, PtP and PtMP devices, and disruptions in operational areas.</li>
+          <li>Provide fast, accurate technical support to users and site operations through a ticketing system.</li>
+          <li>Install, maintain, and troubleshoot VHMS on Komatsu heavy equipment, including automatic data download setup.</li>
+          <li>Install, configure, and maintain CCTV systems (DVR and NVR) and solar-and-battery powered mobile towers.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Jan 2023 – Dec 2025</div>
+      <div>
+        <h3>Information Technology Technical Support</h3>
+        <p class="co">PT Cahaya Borneo Sejahtera · Project PT Pamapersada Nusantara, Site ABKL, Kutai Kartanegara, East Kalimantan</p>
+        <ul>
+          <li>Developed network monitoring with Node-RED and The Dude, including UPS and server room monitoring.</li>
+          <li>Installed, configured, maintained, and supported the Smart Refueling system so fueling is recorded and runs properly.</li>
+          <li>Managed the ticketing system for IT requests and incidents; prepared IT site documentation, reports, and KPI monitoring.</li>
+          <li>Installed and maintained network devices (PtP and PtMP), CCTV, and mobile towers.</li>
+          <li>Maintained and troubleshot Smart-D devices (Raspberry Pi and LattePanda) on units, and recorded IT asset data.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Jun 2022 – Dec 2022</div>
+      <div>
+        <h3>Inventory Administrator</h3>
+        <p class="co">PT Global Jet Express · Samarinda, East Kalimantan</p>
+        <ul>
+          <li>Recorded incoming and outgoing goods through the company's system.</li>
+          <li>Served customers directly and by phone, chat, and other channels.</li>
+          <li>Handled deliveries and returns, including damage claim administration, and coordinated with the courier team.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="gallery">
+      <img src="images/work-1.jpg" alt="Field inspection at site">
+      <img src="images/work-2.jpg" alt="Working with the IT team">
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="light" id="projects">
+  <div class="wrap">
+    <div class="eyebrow">Selected work</div>
+    <h2 class="display">Project<br>Portfolio</h2>
+    <div class="projects">
+
+      <article class="project">
+        <div class="pics one"><img src="images/grafana.jpg" alt="Grafana network monitoring dashboard"></div>
+        <div>
+          <div class="date">February 2026</div>
+          <h3>Real-Time Network Monitoring Dashboard with Grafana</h3>
+          <p class="where muted">PT Astra Graphia IT · PAMA Site NPRL</p>
+          <div class="pse">
+            <div><b>Problem</b> Network status was spread out, so outages were hard to see quickly.</div>
+            <div><b>Solution</b> A Grafana dashboard showing the status of network devices and links in one place.</div>
+            <div><b>Result</b> Technicians know immediately when the network goes down and respond faster.</div>
+          </div>
+          <div class="stack"><span>Grafana</span><span>Network Monitoring</span></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="pics"><img src="images/smartd-wiring.jpg" alt="Custom wiring for Smart-D"><img src="images/smartd-button.jpg" alt="ON/OFF button installed in unit"></div>
+        <div>
+          <div class="date">March 2025</div>
+          <h3>Fixing Smart-D Faults on Komatsu Units with Custom Wiring</h3>
+          <p class="where muted">PT Pamapersada Nusantara</p>
+          <div class="pse">
+            <div><b>Problem</b> Smart-D devices often hit RTO (Request Timed Out) unless switched off manually.</div>
+            <div><b>Solution</b> An automatic software restart didn't fix it, so I built custom wiring with an ON/OFF button.</div>
+            <div><b>Result</b> The device can be power-cycled on the spot to clear the RTO condition.</div>
+          </div>
+          <div class="stack"><span>Smart-D</span><span>Wiring</span><span>Troubleshooting</span></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="pics"><img src="images/wa-map.jpg" alt="Network map dashboard"><img src="images/wa-phone.jpg" alt="WhatsApp alert notification"></div>
+        <div>
+          <div class="date">May 2023</div>
+          <h3>Network Monitoring with Automatic WhatsApp Notifications</h3>
+          <p class="where muted">PT Cahaya Borneo Sejahtera · PAMA Site ABKL</p>
+          <div class="pse">
+            <div><b>Problem</b> Technicians couldn't tell whether the network was up or down, so outages were noticed late.</div>
+            <div><b>Solution</b> A real-time network status dashboard with automatic alarms sent to a WhatsApp group.</div>
+            <div><b>Result</b> Technicians are alerted immediately when the network goes down.</div>
+          </div>
+          <div class="stack"><span>Node-RED</span><span>WhatsApp Alerts</span><span>Dashboard</span></div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="pics"><img src="images/tower-1.jpg" alt="Mobile tower at mine site"><img src="images/tower-2.jpg" alt="Solar-powered mobile tower trailer"></div>
+        <div>
+          <div class="date">Field project</div>
+          <h3>Solar-Powered Mobile Tower Assembly</h3>
+          <p class="where muted">PT Pamapersada Nusantara</p>
+          <div class="pse">
+            <div><b>Problem</b> Field areas without grid electricity had no power for network devices and CCTV.</div>
+            <div><b>Solution</b> Assembled mobile towers powered by solar cells and batteries.</div>
+            <div><b>Result</b> Connectivity and surveillance keep running in the field.</div>
+          </div>
+          <div class="stack"><span>Solar Cell</span><span>Battery</span><span>CCTV</span><span>Network</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="display">Thank You</h2>
+    <div class="eyebrow">Let's connect</div>
+    <p>I'm always open to connecting with IT professionals, exploring new opportunities, and sharing knowledge in IT Infrastructure and Technology. Feel free to reach out on LinkedIn or explore my projects on GitHub.</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/saparuddin14/" target="_blank" rel="noopener"><small>LinkedIn</small><span>in/saparuddin14</span></a>
+      <a href="https://github.com/saparblk" target="_blank" rel="noopener"><small>GitHub</small><span>github.com/saparblk</span></a>
+      <a href="mailto:Saparuddin140103@gmail.com"><small>Email</small><span>Saparuddin140103@gmail.com</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Saparuddin · IT Infrastructure Engineer</div>
+</footer>
+
+<div class="lightbox" id="lb"><img alt=""></div>
+<script>
+  const lb = document.getElementById('lb');
+  document.querySelectorAll('.cert img, .project img, .gallery img').forEach(img => {
+    img.addEventListener('click', () => { lb.querySelector('img').src = img.src; lb.classList.add('open'); });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+</script>
+</body>
+</html>

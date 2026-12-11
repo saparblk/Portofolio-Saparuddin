@@ -59,14 +59,20 @@
   .chips span{border:1px solid currentColor;border-radius:99px;padding:4px 12px;font-size:13px;opacity:.8}
 
   /* EDUCATION */
-  .edu-row{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center;margin-top:48px}
-  .edu-row.flip{grid-template-columns:1fr 1.2fr}
-  .edu-row.flip figure{order:-1}
-  .edu .meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:600;font-size:20px;margin-bottom:4px}
-  .edu figure img{border-radius:8px;filter:grayscale(1);aspect-ratio:4/3;object-fit:cover;width:100%}
-  .edu figure img.smk{object-position:70% center}
-  .edu figcaption{font-size:12px;color:var(--muted);margin-top:8px;letter-spacing:.04em}
-  @media (max-width:860px){.edu-row,.edu-row.flip{grid-template-columns:1fr;gap:20px}.edu-row.flip figure{order:0}}
+  <section class="light" id="education">
+  <div class="wrap edu">
+    <div class="edu-photo">
+      <img src="SMK.JPG" alt="SMK Bhakti Loa Janan student ID">
+    </div>
+    <div>
+      <div class="eyebrow">Education</div>
+      <h2>My Education</h2>
+      <div class="meta"><span>SMK Bhakti Loa Janan</span><span>[2018 – 2021]</span></div>
+      <p class="major">Computer and Network Engineering</p>
+      <p>I graduated from SMK Bhakti Loa Janan with a major in Computer and Network Engineering (TKJ), where I built a solid foundation in computer networking, computer hardware, design, and software fundamentals. Throughout my studies, I learned how networks are structured and configured, how computer systems are assembled and maintained, and how basic software is installed and used to support everyday work. To put this knowledge into practice, I completed an internship as an IT Support at PT Trinity Auto, where I gained my first hands-on experience supporting users and handling technical issues in a real working environment. This early exposure shaped my interest in IT infrastructure and prepared me for my career in the mining industry.</p>
+    </div>
+  </div>
+  </section>
 
   /* SKILLS */
   .skills{display:grid;grid-template-columns:1fr 1fr;gap:24px}

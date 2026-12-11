@@ -59,20 +59,15 @@
   .chips span{border:1px solid currentColor;border-radius:99px;padding:4px 12px;font-size:13px;opacity:.8}
 
   /* EDUCATION */
-  <section class="light" id="education">
-  <div class="wrap edu">
-    <div class="edu-photo">
-      <img src="SMK.JPG" alt="SMK Bhakti Loa Janan student ID">
-    </div>
-    <div>
-      <div class="eyebrow">Education</div>
-      <h2>My Education</h2>
-      <div class="meta"><span>SMK Bhakti Loa Janan</span><span>[2018 – 2021]</span></div>
-      <p class="major">Computer and Network Engineering</p>
-      <p>I graduated from SMK Bhakti Loa Janan with a major in Computer and Network Engineering (TKJ), where I built a solid foundation in computer networking, computer hardware, design, and software fundamentals. Throughout my studies, I learned how networks are structured and configured, how computer systems are assembled and maintained, and how basic software is installed and used to support everyday work. To put this knowledge into practice, I completed an internship as an IT Support at PT Trinity Auto, where I gained my first hands-on experience supporting users and handling technical issues in a real working environment. This early exposure shaped my interest in IT infrastructure and prepared me for my career in the mining industry.</p>
-    </div>
-  </div>
-  </section>
+  #education{border-top:1px solid #dedad2;overflow:hidden}
+  .edu{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+  .edu-photo{position:relative}
+  .edu-photo::before{content:"";position:absolute;right:100%;width:100vw;top:5%;bottom:20%;background:#111}
+  .edu-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:70% center}
+  .edu h2{font-size:clamp(40px,6vw,72px);font-weight:700;letter-spacing:-.02em;line-height:1.1;padding-bottom:16px;border-bottom:2px solid #b9b5ad;margin-bottom:24px}
+  .edu .meta{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;font-weight:600;font-size:18px}
+  .edu .meta span:last-child{font-weight:400;font-size:15px}
+  .edu .major{font-weight:600;margin:4px 0 12px}
 
   /* SKILLS */
   .skills{display:grid;grid-template-columns:1fr 1fr;gap:24px}
@@ -188,33 +183,16 @@
 </section>
 
 <!-- EDUCATION -->
-<section id="education">
+<section class="light" id="education">
   <div class="wrap edu">
-    <div class="eyebrow">Education</div>
-    <h2 class="display">My<br>Education</h2>
-
-    <div class="edu-row">
-      <div>
-        <div class="meta"><span>SMK Bhakti Loa Janan</span><span class="muted">2018 – 2021</span></div>
-        <p class="muted" style="margin-bottom:16px">Computer and Network Engineering (TKJ)</p>
-        <p>I built a solid foundation in computer networking, computer hardware, design, and software fundamentals: how networks are structured and configured, how computer systems are assembled and maintained, and how basic software supports everyday work.</p>
-      </div>
-      <figure>
-        <img class="smk" src="SMK.jpg" alt="SMK Bhakti Loa Janan student ID">
-        <figcaption>2018 · Student at SMK Bhakti Loa Janan</figcaption>
-      </figure>
+    <div class="edu-photo">
+      <img src="SMK.JPG" alt="SMK Bhakti Loa Janan student ID">
     </div>
-
-    <div class="edu-row flip">
-      <div>
-        <div class="meta"><span>Internship</span><span class="muted">PT Trinity Auto</span></div>
-        <p class="muted" style="margin-bottom:16px">IT Support</p>
-        <p>My first hands-on experience supporting users and handling technical issues in a real working environment. It shaped my interest in IT infrastructure and prepared me for my career in the mining industry.</p>
-      </div>
-      <figure>
-        <img src="field-komatsu.jpg" alt="Working on a Komatsu unit">
-        <figcaption>Today · IT Infrastructure in the field</figcaption>
-      </figure>
+    <div>
+      <h2>My Education</h2>
+      <div class="meta"><span>SMK Bhakti Loa Janan</span><span>[2018 – 2021]</span></div>
+      <p class="major">Computer and Network Engineering</p>
+      <p>I graduated from SMK Bhakti Loa Janan with a major in Computer and Network Engineering (TKJ), where I built a solid foundation in computer networking, computer hardware, design, and software fundamentals. Throughout my studies, I learned how networks are structured and configured, how computer systems are assembled and maintained, and how basic software is installed and used to support everyday work. To put this knowledge into practice, I completed an internship as an IT Support at PT Trinity Auto, where I gained my first hands-on experience supporting users and handling technical issues in a real working environment. This early exposure shaped my interest in IT infrastructure and prepared me for my career in the mining industry.</p>
     </div>
   </div>
 </section>

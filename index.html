@@ -61,8 +61,11 @@
   /* EDUCATION */
   .edu{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center}
   .edu .meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:600;font-size:20px;margin-bottom:4px}
-  .edu .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .edu .pics img{aspect-ratio:3/4;width:100%}
+  .edu .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+  .edu .pics figure:nth-child(2){margin-top:56px}
+  .edu .pics img{aspect-ratio:3/4;width:100%;border-radius:8px}
+  .edu .pics img.smk{object-position:65% center}
+  .edu .pics figcaption{font-size:12px;color:var(--muted);margin-top:8px;letter-spacing:.04em}
 
   /* SKILLS */
   .skills{display:grid;grid-template-columns:1fr 1fr;gap:24px}
@@ -188,10 +191,16 @@
       <p>I built a solid foundation in computer networking, computer hardware, design, and software fundamentals: how networks are structured and configured, how computer systems are assembled and maintained, and how basic software supports everyday work.</p>
       <p style="margin-top:12px">I completed an internship as an <strong>IT Support at PT Trinity Auto</strong>, my first hands-on experience supporting users and handling technical issues in a real working environment. It shaped my interest in IT infrastructure and prepared me for my career in the mining industry.</p>
     </div>
-        <div class="pics">
-      <img src="SMK.jpg" alt="SMK Bhakti Loa Janan">
-      <img src="field-komatsu.jpg" alt="Working on a Komatsu unit">
-    </div>
+       <div class="pics">
+        <figure>
+        <img class="smk" src="SMK.JPG" alt="SMK Bhakti Loa Janan student ID">
+        <figcaption>2018 · Student at SMK Bhakti Loa Janan</figcaption>
+        </figure>
+        <figure>
+        <img src="field-komatsu.jpg" alt="Working on a Komatsu unit">
+        <figcaption>Today · IT Infrastructure in the field</figcaption>
+        </figure>
+      </div>
   </div>
 </section>
 

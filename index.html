@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no">
 <head>
 <meta charset="UTF-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Saparuddin | IT Infrastructure Engineer</title>
 <meta name="description" content="Portfolio of Saparuddin, IT Infrastructure Engineer with 4 years of experience in the mining industry.">
@@ -58,9 +59,12 @@
   .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
   h2.display{font-size:clamp(48px,8vw,96px);margin-bottom:36px}
 
+  /* JUSTIFY */
+  .about p,.edu p,.job li,.contact p,.pse div{text-align:justify;hyphens:auto}
+
   /* ABOUT */
   .about{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:center}
-  .about img{border-radius:6px;aspect-ratio:4/5;object-fit:cover;width:100%}
+  .about img{border-radius:6px;aspect-ratio:4/5;object-fit:cover;object-position:center top;width:100%}
   .about p{font-size:18px}
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
   .chips span{border:1px solid currentColor;border-radius:99px;padding:4px 12px;font-size:13px;opacity:.8}
@@ -143,6 +147,9 @@
     .gallery{grid-template-columns:1fr}
     .project{padding:20px;gap:24px}
     .hero{--h:min(58vh,440px);padding-top:32px}
+    .stage h1{top:8px;bottom:auto;font-size:min(24vw,110px);z-index:3}
+    .stage img{height:84%;margin-top:auto;z-index:2}
+    .about img{aspect-ratio:4/5}
     .hero .tag{position:static;width:100%;padding:16px 0 28px}
     .hero .tag .wrap{flex-direction:column;align-items:flex-start;gap:8px}
     .edu{gap:32px}

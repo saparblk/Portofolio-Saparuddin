@@ -47,6 +47,7 @@
   .hero{--h:min(78vh,640px);position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding-top:60px}
   .stage{position:relative;height:var(--h);width:100%;display:flex;justify-content:center}
   .stage h1{position:absolute;left:50%;bottom:calc(var(--h) * .34);transform:translateX(-50%);font-size:min(calc(var(--h) * .47),21vw);color:var(--light);white-space:nowrap;z-index:1}
+  .stage h1 .b{color:#1b1a19;-webkit-text-stroke:2px rgba(243,241,236,.28)}
   .stage img{position:relative;z-index:2;height:100%;width:auto}
   .hero .tag{position:absolute;z-index:3;bottom:28px;left:0;right:0}
   .hero .tag .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
@@ -65,11 +66,11 @@
   html.js .reveal{opacity:0;transform:translateY(32px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.8,.3,1);transition-delay:var(--d,0s)}
   html.js .reveal.left{transform:translateX(-48px)}
   html.js .reveal.right{transform:translateX(48px)}
-  html.js .reveal.in{opacity:1;transform:none}
+  html.js .reveal.in,html.js .reveal.left.in,html.js .reveal.right.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
 
-  /* JUSTIFY */
-  .about p,.edu p,.job li,.contact p,.pse div{text-align:justify;hyphens:auto}
+  /* TEXT */
+  .about p,.edu p,.job li,.contact p,.pse div{text-align:left;hyphens:none}
 
   /* ABOUT */
   .about{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:center}
@@ -163,15 +164,10 @@
     .job{gap:8px}
     .gallery{grid-template-columns:1fr}
     .project{padding:20px;gap:24px}
-    .hero{--h:min(58vh,440px);padding-top:32px}
-    .stage h1{top:8px;bottom:auto;font-size:min(24vw,110px);z-index:3;animation:riseUp 1.2s cubic-bezier(.22,.8,.3,1) .5s both}
-    @keyframes riseUp{
-      0%{transform:translate(-50%,calc(var(--h) * .36));z-index:1}
-      99%{z-index:1}
-      100%{transform:translate(-50%,0);z-index:3}
-    }
-    @media (prefers-reduced-motion:reduce){.stage h1{animation:none}}
-    .stage img{height:84%;margin-top:auto;z-index:2}
+    .hero{--h:min(62vh,470px);padding-top:28px}
+    .stage h1{top:auto;bottom:calc(var(--h) * .40);font-size:min(25vw,118px);z-index:1;animation:none}
+    .stage h1 .b{-webkit-text-stroke:1.5px rgba(243,241,236,.3)}
+    .stage img{height:100%;margin-top:auto;z-index:2}
     .about img{aspect-ratio:4/5}
     .hero .tag{position:static;width:100%;padding:16px 0 28px}
     .hero .tag .wrap{flex-direction:column;align-items:flex-start;gap:8px}
@@ -199,7 +195,7 @@
 
 <header class="hero" id="top">
   <div class="stage">
-    <h1 class="display">Portfolio</h1>
+    <h1 class="display"><span>Port</span><span class="b">folio</span></h1>
     <img src="profile.png" alt="Saparuddin">
   </div>
   <div class="tag">

@@ -46,8 +46,8 @@
   /* HERO */
   .hero{--h:min(78vh,640px);position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding-top:60px}
   .stage{position:relative;height:var(--h);width:100%;display:flex;justify-content:center}
-  .stage h1{position:absolute;left:50%;bottom:calc(var(--h) * .34);transform:translateX(-50%);font-size:min(calc(var(--h) * .47),21vw);color:var(--light);white-space:nowrap;z-index:1}
-  .stage h1 .b{color:#1b1a19;-webkit-text-stroke:2px rgba(243,241,236,.28)}
+  .stage h1{position:absolute;left:0;right:0;text-align:center;bottom:calc(var(--h) * .34);font-size:min(calc(var(--h) * .47),21vw);color:var(--light);white-space:nowrap}
+  .stage h1 .b{position:relative;z-index:3;color:#1b1a19;-webkit-text-stroke:2px rgba(243,241,236,.35)}
   .stage img{position:relative;z-index:2;height:100%;width:auto}
   .hero .tag{position:absolute;z-index:3;bottom:28px;left:0;right:0}
   .hero .tag .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
@@ -165,7 +165,7 @@
     .gallery{grid-template-columns:1fr}
     .project{padding:20px;gap:24px}
     .hero{--h:min(62vh,470px);padding-top:28px}
-    .stage h1{top:auto;bottom:calc(var(--h) * .40);font-size:min(25vw,118px);z-index:1;animation:none}
+    .stage h1{top:auto;bottom:calc(var(--h) * .40);font-size:min(25vw,118px);animation:none}
     .stage h1 .b{-webkit-text-stroke:1.5px rgba(243,241,236,.3)}
     .stage img{height:100%;margin-top:auto;z-index:2}
     .about img{aspect-ratio:4/5}
@@ -372,7 +372,7 @@
         <div>
           <div class="date">February 2026</div>
           <h3>Real-Time Network Monitoring Dashboard with Grafana</h3>
-          <p class="where muted">PT Astra Graphia Information Technology · Project PT Pamapersada Nusantara, Site NPRL</p>
+          <p class="where muted">PT Astra Graphia IT · PAMA Site NPRL</p>
           <div class="pse">
             <div><b>Problem</b> Network status was spread out, so outages were hard to see quickly.</div>
             <div><b>Solution</b> A Grafana dashboard showing the status of network devices and links in one place.</div>
@@ -387,7 +387,7 @@
         <div>
           <div class="date">March 2025</div>
           <h3>Fixing Smart-D Faults on Komatsu Units with Custom Wiring</h3>
-          <p class="where muted">PT Cahaya Borneo Sejahtera · Project PT Pamapersada Nusantara, Site ABKL</p>
+          <p class="where muted">PT Pamapersada Nusantara</p>
           <div class="pse">
             <div><b>Problem</b> Smart-D devices often hit RTO (Request Timed Out) unless switched off manually.</div>
             <div><b>Solution</b> An automatic software restart didn't fix it, so I built custom wiring with an ON/OFF button.</div>
@@ -402,7 +402,7 @@
         <div>
           <div class="date">May 2023</div>
           <h3>Network Monitoring with Automatic WhatsApp Notifications</h3>
-          <p class="where muted">PT Cahaya Borneo Sejahtera · Project PT Pamapersada Nusantara, Site ABKL</p>
+          <p class="where muted">PT Cahaya Borneo Sejahtera · PAMA Site ABKL</p>
           <div class="pse">
             <div><b>Problem</b> Technicians couldn't tell whether the network was up or down, so outages were noticed late.</div>
             <div><b>Solution</b> A real-time network status dashboard with automatic alarms sent to a WhatsApp group.</div>
@@ -417,7 +417,7 @@
         <div>
           <div class="date">Field project</div>
           <h3>Solar-Powered Mobile Tower Assembly</h3>
-          <p class="where muted">PT Astra Graphia Information Technology · Project PT Pamapersada Nusantara, Site NPRL</p>
+          <p class="where muted">PT Pamapersada Nusantara</p>
           <div class="pse">
             <div><b>Problem</b> Field areas without grid electricity had no power for network devices and CCTV.</div>
             <div><b>Solution</b> Assembled mobile towers powered by solar cells and batteries.</div>
